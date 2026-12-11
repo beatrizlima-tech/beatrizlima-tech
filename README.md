@@ -18,81 +18,6 @@
   <a href="https://github.com/beatrizlima-tech?tab=repositories">Meus repositórios</a>
 </p>
 
-<details>
-<summary><strong>🇺🇸 Read this profile in English — click to expand</strong></summary>
-
-## 👩‍💻 About me
-
-I'm a Brazilian developer with a degree in **IT Management**, currently pursuing a bachelor's degree in **Information Systems**.
-
-I focus on **Java back-end development**, working with Spring Boot, REST APIs, databases, business logic, security, and automated testing. I also build web interfaces with **Angular and TypeScript**.
-
-Through personal, academic, and collaborative projects, I've gained experience with layered architecture, JWT authentication, SQL and NoSQL databases, asynchronous messaging, and integrations between services. I'm also exploring **cybersecurity** and responsible AI integration.
-
-🎯 **Career goal:** Java Back-end or Full Stack junior roles and internship opportunities.
-
-## 🛠️ Technologies and tools
-
-**Development:** Java, Spring Boot, Hibernate / JPA, Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap, PostgreSQL, MySQL, and MongoDB.
-
-**Tools and practices:** Docker, RabbitMQ, Maven, Git, GitHub, Postman, IntelliJ IDEA, VS Code, JUnit, Mockito, MockMvc, Vitest, Swagger / OpenAPI, Spring Security, JWT, and Flyway.
-
-## ⭐ Featured projects
-
-### 📦 Product Management — Java + Angular
-
-A full-stack product and inventory management application featuring a dashboard, REST API, and a recycle bin. Products can be soft-deleted, restored within 30 days, or permanently removed, with scheduled cleanup of expired records.
-
-**Highlights:** business rules, PostgreSQL persistence, Flyway migrations, Angular interface, and automated testing.
-
-**Tech stack:** Java, Spring Boot, PostgreSQL, Angular, TypeScript, Flyway, Docker, JUnit, and Vitest.
-
-[Back-end repository](https://github.com/beatrizlima-tech/gestao-produtos-api) · [Front-end repository](https://github.com/beatrizlima-tech/gestao-produtos-web)
-
-### 💰 Personal Finance Platform — Java + Angular + AI
-
-A multi-service personal finance project covering JWT authentication, income and expense management, user-specific data protection, asynchronous processing with RabbitMQ, and financial report generation with AI.
-
-The repositories include a finance API, an authentication API, an internal AI service, and an Angular web application. **The platform is still evolving**, including end-to-end integration across services.
-
-**Tech stack:** Java, Spring Boot, Spring Security, Angular, PostgreSQL, MySQL, MongoDB, RabbitMQ, Docker, and OpenAI API.
-
-[Finance API](https://github.com/beatrizlima-tech/api-financas) · [Authentication API](https://github.com/beatrizlima-tech/api-autenticacao) · [AI Service](https://github.com/beatrizlima-tech/api-agentesia) · [Angular Front-end](https://github.com/beatrizlima-tech/web-financas)
-
-### 🌦️ Alerta Clima — Le Wagon Hackathon 🥈
-
-A collaborative Ruby on Rails project created during the **EduMais x Le Wagon Hackathon**, held in Rio de Janeiro on November 28, 2026. Our team placed **second overall**.
-
-The platform aims to support climate risk awareness and community preparedness. **My contribution:** a seven-day weather calendar, daily reports with preventive guidance, and a personalized emergency checklist.
-
-**Tech stack:** Ruby, Ruby on Rails, PostgreSQL, HTML, CSS, and JavaScript.
-
-[Team repository](https://github.com/julia-freitas/hackathon-lewagon) · [My code contribution](https://github.com/julia-freitas/hackathon-lewagon/commit/465046057d41c8a21145e68955078a41d33d8bb6)
-
-### 🔐 Authentication API — Java + Spring Security
-
-An authentication service developed as part of the personal finance ecosystem, with user registration, JWT-based access control, password recovery by email, protected password storage using Argon2id, and automated tests.
-
-**Highlights:** Spring Security, secure password handling, Flyway migrations, and a documented suite of 30 automated tests.
-
-**Tech stack:** Java, Spring Boot, Spring Security, MySQL, JWT, Flyway, JUnit, and Docker.
-
-[Authentication API repository](https://github.com/beatrizlima-tech/api-autenticacao)
-
-## 📚 Currently learning
-
-- Java, Spring Boot, Angular, software testing, and software architecture.
-- Cybersecurity and secure software development.
-- System integration and responsible AI-powered applications.
-
-## 📫 Let's connect
-
-I'm open to junior and internship opportunities in **Java Back-end and Full Stack development**.
-
-[LinkedIn](https://www.linkedin.com/in/beatrizlima-tech) · [Email](mailto:bealima.tech@gmail.com) · [All repositories](https://github.com/beatrizlima-tech?tab=repositories)
-
-</details>
-
 ---
 
 ## 👩‍💻 Sobre mim
@@ -188,6 +113,83 @@ Estou aberta a oportunidades de **estágio e desenvolvimento Java Back-end ou Fu
   <img height="190" src="https://github-stats-extended.vercel.app/api/top-langs/?username=beatrizlima-tech&layout=compact&langs_count=10&theme=github_dark" alt="Linguagens mais utilizadas no GitHub" />
   <img height="190" src="https://github-stats-extended.vercel.app/api?username=beatrizlima-tech&show_icons=true&theme=github_dark&include_all_commits=true" alt="Estatísticas de atividade no GitHub" />
 </p>
+
+</details>
+
+---
+
+<details>
+<summary><strong>🇺🇸 Read this profile in English — click to expand</strong></summary>
+
+## 👩‍💻 About me
+
+I'm a Brazilian developer with a degree in **IT Management**, currently pursuing a bachelor's degree in **Information Systems**.
+
+I focus on **Java back-end development**, working with Spring Boot, REST APIs, databases, business logic, security, and automated testing. I also build web interfaces with **Angular and TypeScript**.
+
+Through personal, academic, and collaborative projects, I've gained experience with layered architecture, JWT authentication, SQL and NoSQL databases, asynchronous messaging, and integrations between services. I'm also exploring **cybersecurity** and responsible AI integration.
+
+🎯 **Career goal:** Java Back-end or Full Stack junior roles and internship opportunities.
+
+## 🛠️ Technologies and tools
+
+**Development:** Java, Spring Boot, Hibernate / JPA, Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap, PostgreSQL, MySQL, and MongoDB.
+
+**Tools and practices:** Docker, RabbitMQ, Maven, Git, GitHub, Postman, IntelliJ IDEA, VS Code, JUnit, Mockito, MockMvc, Vitest, Swagger / OpenAPI, Spring Security, JWT, and Flyway.
+
+## ⭐ Featured projects
+
+### 📦 Product Management — Java + Angular
+
+A full-stack product and inventory management application featuring a dashboard, REST API, and a recycle bin. Products can be soft-deleted, restored within 30 days, or permanently removed, with scheduled cleanup of expired records.
+
+**Highlights:** business rules, PostgreSQL persistence, Flyway migrations, Angular interface, and automated testing.
+
+**Tech stack:** Java, Spring Boot, PostgreSQL, Angular, TypeScript, Flyway, Docker, JUnit, and Vitest.
+
+[Back-end repository](https://github.com/beatrizlima-tech/gestao-produtos-api) · [Front-end repository](https://github.com/beatrizlima-tech/gestao-produtos-web)
+
+### 💰 Personal Finance Platform — Java + Angular + AI
+
+A multi-service personal finance project covering JWT authentication, income and expense management, user-specific data protection, asynchronous processing with RabbitMQ, and financial report generation with AI.
+
+The repositories include a finance API, an authentication API, an internal AI service, and an Angular web application. **The platform is still evolving**, including end-to-end integration across services.
+
+**Tech stack:** Java, Spring Boot, Spring Security, Angular, PostgreSQL, MySQL, MongoDB, RabbitMQ, Docker, and OpenAI API.
+
+[Finance API](https://github.com/beatrizlima-tech/api-financas) · [Authentication API](https://github.com/beatrizlima-tech/api-autenticacao) · [AI Service](https://github.com/beatrizlima-tech/api-agentesia) · [Angular Front-end](https://github.com/beatrizlima-tech/web-financas)
+
+### 🌦️ Alerta Clima — Le Wagon Hackathon 🥈
+
+A collaborative Ruby on Rails project created during the **EduMais x Le Wagon Hackathon**, held in Rio de Janeiro on November 28, 2026. Our team placed **second overall**.
+
+The platform aims to support climate risk awareness and community preparedness. **My contribution:** a seven-day weather calendar, daily reports with preventive guidance, and a personalized emergency checklist.
+
+**Tech stack:** Ruby, Ruby on Rails, PostgreSQL, HTML, CSS, and JavaScript.
+
+[Team repository](https://github.com/julia-freitas/hackathon-lewagon) · [My code contribution](https://github.com/julia-freitas/hackathon-lewagon/commit/465046057d41c8a21145e68955078a41d33d8bb6)
+
+### 🔐 Authentication API — Java + Spring Security
+
+An authentication service developed as part of the personal finance ecosystem, with user registration, JWT-based access control, password recovery by email, protected password storage using Argon2id, and automated tests.
+
+**Highlights:** Spring Security, secure password handling, Flyway migrations, and a documented suite of 30 automated tests.
+
+**Tech stack:** Java, Spring Boot, Spring Security, MySQL, JWT, Flyway, JUnit, and Docker.
+
+[Authentication API repository](https://github.com/beatrizlima-tech/api-autenticacao)
+
+## 📚 Currently learning
+
+- Java, Spring Boot, Angular, software testing, and software architecture.
+- Cybersecurity and secure software development.
+- System integration and responsible AI-powered applications.
+
+## 📫 Let's connect
+
+I'm open to junior and internship opportunities in **Java Back-end and Full Stack development**.
+
+[LinkedIn](https://www.linkedin.com/in/beatrizlima-tech) · [Email](mailto:bealima.tech@gmail.com) · [All repositories](https://github.com/beatrizlima-tech?tab=repositories)
 
 </details>
 
