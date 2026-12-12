@@ -35,8 +35,12 @@ Em projetos pessoais, acadêmicos e colaborativos, tenho aplicado arquitetura em
 **Desenvolvimento**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,angular,ts,js,html,css,bootstrap,postgres,mysql,mongodb&perline=12" alt="Java, Spring, Hibernate, Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap, PostgreSQL, MySQL e MongoDB" />
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,angular,ts,js,html,css,bootstrap,ruby,rails,postgres,mysql,mongodb&perline=7" alt="Java, Spring, Hibernate, Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap, Ruby, Ruby on Rails, PostgreSQL, MySQL e MongoDB" />
 </p>
+
+**Experiência complementar em projetos colaborativos**
+
+Ruby e Ruby on Rails (hackathon); Python (em aprendizado, aplicado ao processamento de dados geográficos do IBGE no Alerta Clima); SQL (consultas e persistência de dados).
 
 **Ferramentas e infraestrutura**
 
@@ -80,7 +84,9 @@ A aplicação busca tornar informações sobre riscos climáticos mais acessíve
 
 **Tecnologias:** Ruby, Ruby on Rails, PostgreSQL, HTML, CSS e JavaScript.
 
-🔗 [Repositório da equipe](https://github.com/julia-freitas/hackathon-lewagon) · [Minha contribuição no código](https://github.com/julia-freitas/hackathon-lewagon/commit/465046057d41c8a21145e68955078a41d33d8bb6)
+**Evolução pós-hackathon (em desenvolvimento):** ampliação da cobertura meteorológica nacional, melhorias na localização geográfica, no controle de áudio e na segurança da indicação de pontos de apoio.
+
+🔗 [Meu fork — Alerta Clima](https://github.com/beatrizlima-tech/hackathon-lewagon) · [Repositório da equipe](https://github.com/julia-freitas/hackathon-lewagon) · [Minha contribuição no código](https://github.com/julia-freitas/hackathon-lewagon/commit/465046057d41c8a21145e68955078a41d33d8bb6)
 
 ### 🔐 API de Autenticação — Java + Spring Security
 
@@ -109,6 +115,8 @@ Estou aberta a oportunidades de **estágio e desenvolvimento Java Back-end ou Fu
 <details>
 <summary><strong>📊 Estatísticas do GitHub — clique para visualizar</strong></summary>
 
+> O gráfico de linguagens é calculado automaticamente a partir dos repositórios considerados pelo serviço. Não mede proficiência e pode não incluir forks, repositórios privados ou contribuições em projetos de terceiros.
+
 <p align="center">
   <img height="190" src="https://github-stats-extended.vercel.app/api/top-langs/?username=beatrizlima-tech&layout=compact&langs_count=10&theme=github_dark" alt="Linguagens mais utilizadas no GitHub" />
   <img height="190" src="https://github-stats-extended.vercel.app/api?username=beatrizlima-tech&show_icons=true&theme=github_dark&include_all_commits=true" alt="Estatísticas de atividade no GitHub" />
@@ -133,7 +141,9 @@ Through personal, academic, and collaborative projects, I've gained experience w
 
 ## 🛠️ Technologies and tools
 
-**Development:** Java, Spring Boot, Hibernate / JPA, Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap, PostgreSQL, MySQL, and MongoDB.
+**Development:** Java, Spring Boot, Hibernate / JPA, Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap, Ruby, Ruby on Rails, PostgreSQL, MySQL, and MongoDB.
+
+**Additional project experience:** Ruby and Rails (hackathon); Python (currently learning through IBGE geographic data processing for Alerta Clima); SQL (queries and data persistence).
 
 **Tools and practices:** Docker, RabbitMQ, Maven, Git, GitHub, Postman, IntelliJ IDEA, VS Code, JUnit, Mockito, MockMvc, Vitest, Swagger / OpenAPI, Spring Security, JWT, and Flyway.
 
@@ -167,7 +177,9 @@ The platform aims to support climate risk awareness and community preparedness. 
 
 **Tech stack:** Ruby, Ruby on Rails, PostgreSQL, HTML, CSS, and JavaScript.
 
-[Team repository](https://github.com/julia-freitas/hackathon-lewagon) · [My code contribution](https://github.com/julia-freitas/hackathon-lewagon/commit/465046057d41c8a21145e68955078a41d33d8bb6)
+**Post-hackathon work (in progress):** nationwide weather coverage, geographic location improvements, audio playback controls, and safer support-point recommendations.
+
+[My fork — Alerta Clima](https://github.com/beatrizlima-tech/hackathon-lewagon) · [Team repository](https://github.com/julia-freitas/hackathon-lewagon) · [My code contribution](https://github.com/julia-freitas/hackathon-lewagon/commit/465046057d41c8a21145e68955078a41d33d8bb6)
 
 ### 🔐 Authentication API — Java + Spring Security
 
